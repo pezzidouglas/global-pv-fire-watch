@@ -148,7 +148,8 @@
     "candidate-aus-brand-in-kettenreaktion-kulturscheune-lo-solarmodul-st-unbewohnbar-u": "de-moelschow-kulturscheune-2026",
     "candidate-80-acre-an-and-at-blazes-both-broke-dripping-farm-fires-from-grass-in-in": "us-eagle-point-agate-bay-july-2024",
     "candidate-afgekeurd-branden-daar-ik-na-schrok-van-vier-zonnepaneleninstallaties": "nl-rosmalen-pastelblauw-2026",
-    "candidate-ai-ciip-edificio-episodio-evacuato-fotovoltaici-incendio-la-legato-nella": "it-ascoli-piceno-ciip-2026"
+    "candidate-ai-ciip-edificio-episodio-evacuato-fotovoltaici-incendio-la-legato-nella": "it-ascoli-piceno-ciip-2026",
+    "candidate-al-boldone-coinvolti-di-edificio-fotovoltaici-in-incendio-locatelli-pann": "it-torre-boldone-locatelli-2026"
   },
   "excludedRecords": {
     "index-2025-11-uk-fire-service-tackles-solar-fire-every-two-days": "Aggregate statistics article, not an incident",
@@ -426,6 +427,11 @@
     "candidate-ablaze-andhra-battery-boy-explosion-five-hut-in-india-kills-nandyal-news": "duplicate excluded coverage of a solar-battery-only event",
     "candidate-automatic-biogas-electrical-farm-fire-for-french-installs-meet-mw-of-req": "context only: fire-safety installation article",
     "candidate-光伏火灾频发-问题到底出在哪": "context only: general PV fire-risk commentary without a distinct event",
-    "candidate-begint-bij-bij-bij-brand-de-het-niet-paneel-stekker-vaak-zonnepanelen": "context only: connector fire-safety guidance"
+    "candidate-begint-bij-bij-bij-brand-de-het-niet-paneel-stekker-vaak-zonnepanelen": "context only: connector fire-safety guidance",
+    "candidate-buying-citing-comment-department-discouraging-doe-energy-equipment-fires": "context only: consumer solar-installation fire-safety warning, not a distinct incident",
+    "candidate-al-boldone-coinvolti-di-edificio-fotovoltaici-in-incendio-locatelli-pann": "promoted to it-torre-boldone-locatelli-2026; PV involvement confirmed, PV ignition only suspected",
+    "candidate-contractor-explosion-in-ma-methuen-panel-solar-sparks": "excluded: gas-line rupture and gas explosion during contractor work, with no PV-equipment involvement established",
+    "candidate-1100-आगर-आव-घर-छत-तर-दन-नल-पय-पर-पर-लग-लर-हज": "excluded: solar-subsidy and installation-program article, not a fire incident",
+    "candidate-gu-hasara-karavan-marmaris-neden-nes-oldu-paneli-sistemi-te-yangını": "excluded: mobile caravan solar-system fire outside the fixed rooftop and utility-scale scope"
   }
 }
