@@ -149,7 +149,8 @@
     "candidate-80-acre-an-and-at-blazes-both-broke-dripping-farm-fires-from-grass-in-in": "us-eagle-point-agate-bay-july-2024",
     "candidate-afgekeurd-branden-daar-ik-na-schrok-van-vier-zonnepaneleninstallaties": "nl-rosmalen-pastelblauw-2026",
     "candidate-ai-ciip-edificio-episodio-evacuato-fotovoltaici-incendio-la-legato-nella": "it-ascoli-piceno-ciip-2026",
-    "candidate-al-boldone-coinvolti-di-edificio-fotovoltaici-in-incendio-locatelli-pann": "it-torre-boldone-locatelli-2026"
+    "candidate-al-boldone-coinvolti-di-edificio-fotovoltaici-in-incendio-locatelli-pann": "it-torre-boldone-locatelli-2026",
+    "candidate-10-after-at-brc-breaks-catche-company-destroyed-fire-generator-in-out-pa": "in-surat-udhna-brc-2026"
   },
   "excludedRecords": {
     "index-2025-11-uk-fire-service-tackles-solar-fire-every-two-days": "Aggregate statistics article, not an incident",
@@ -432,6 +433,14 @@
     "candidate-al-boldone-coinvolti-di-edificio-fotovoltaici-in-incendio-locatelli-pann": "promoted to it-torre-boldone-locatelli-2026; PV involvement confirmed, PV ignition only suspected",
     "candidate-contractor-explosion-in-ma-methuen-panel-solar-sparks": "excluded: gas-line rupture and gas explosion during contractor work, with no PV-equipment involvement established",
     "candidate-1100-आगर-आव-घर-छत-तर-दन-नल-पय-पर-पर-लग-लर-हज": "excluded: solar-subsidy and installation-program article, not a fire incident",
-    "candidate-gu-hasara-karavan-marmaris-neden-nes-oldu-paneli-sistemi-te-yangını": "excluded: mobile caravan solar-system fire outside the fixed rooftop and utility-scale scope"
+    "candidate-gu-hasara-karavan-marmaris-neden-nes-oldu-paneli-sistemi-te-yangını": "excluded: mobile caravan solar-system fire outside the fixed rooftop and utility-scale scope",
+    "candidate-news-noida-अफर-आग-छत-टर-तफर-नल-पर-मच-लग-लर": "excluded: rooftop solar-battery fire with no PV module or balance-of-system involvement established",
+    "candidate-central-de-de-de-de-de-de-departamento-ejercicio-en-extincio-incendios-i": "context only: fire-and-rescue exercise at a solar plant, not a real incident",
+    "candidate-after-concerns-destroys-fire-lagos-nigerians-raise-safety-solar-warehous": "excluded: warehouse inventory fire involving stored solar equipment and lithium batteries, not an operating PV installation",
+    "candidate-60-अपन-आग-ऊर-ऊर-कम-कर-कल-खपत-जयप-तक-नए-नल-बढ-रक-रव-रह-लर-वन-षण-सद": "context only: energy-conservation article, not a fire incident",
+    "candidate-at-been-business-could-fire-have-horrendous-owner-panel-says-solar": "excluded: business-premises fire with no installed PV component reported burning",
+    "candidate-actualiza-contra-de-de-energi-incendios-normas-para-paulo-plantas-sa-seg": "context only: updated solar-plant fire-safety rules, not an incident",
+    "candidate-10-after-at-brc-breaks-catche-company-destroyed-fire-generator-in-out-pa": "promoted to in-surat-udhna-brc-2026; generator fire burned eight to ten installed rooftop PV modules",
+    "candidate-at-burnt-coffee-did-false-get-hydro-mount-not-plant-power-solar": "excluded: fact check established that the reported solar-plant fire did not occur"
   }
 }

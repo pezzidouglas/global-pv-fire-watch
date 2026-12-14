@@ -2,10 +2,10 @@
   "schemaVersion": 2,
   "cadence": "daily",
   "overallStatus": "degraded",
-  "lastAttemptAt": "2026-12-07T16:58:06.745Z",
-  "lastSuccessfulCheckAt": "2026-12-07T16:58:06.745Z",
-  "lastValidatedSnapshotAt": "2026-12-07T16:58:06.745Z",
-  "lastContentChangeAt": "2026-12-07T17:20:00.000Z",
+  "lastAttemptAt": "2026-12-14T16:54:40.266Z",
+  "lastSuccessfulCheckAt": "2026-12-14T16:54:40.266Z",
+  "lastValidatedSnapshotAt": "2026-12-14T16:54:40.266Z",
+  "lastContentChangeAt": "2026-12-14T17:20:00.000Z",
   "sources": [
     {
       "id": "google-news",
@@ -15,7 +15,7 @@
       "successfulQueries": 27,
       "failedQueries": 0,
       "lookbackDays": 21,
-      "recordCount": 5
+      "recordCount": 8
     },
     {
       "id": "gdelt-doc",
