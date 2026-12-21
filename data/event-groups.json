@@ -150,7 +150,11 @@
     "candidate-afgekeurd-branden-daar-ik-na-schrok-van-vier-zonnepaneleninstallaties": "nl-rosmalen-pastelblauw-2026",
     "candidate-ai-ciip-edificio-episodio-evacuato-fotovoltaici-incendio-la-legato-nella": "it-ascoli-piceno-ciip-2026",
     "candidate-al-boldone-coinvolti-di-edificio-fotovoltaici-in-incendio-locatelli-pann": "it-torre-boldone-locatelli-2026",
-    "candidate-10-after-at-brc-breaks-catche-company-destroyed-fire-generator-in-out-pa": "in-surat-udhna-brc-2026"
+    "candidate-10-after-at-brc-breaks-catche-company-destroyed-fire-generator-in-out-pa": "in-surat-udhna-brc-2026",
+    "candidate-arroio-atinge-balnea-comec-de-do-em-em-energia-fogo-galpa-quadro-rio-sil": "br-balneario-arroio-do-silva-2026",
+    "candidate-news-vidisha-आग-टल-दस-बड-मच-यर-लग-लर-हड": "in-gulabganj-vidisha-2026",
+    "candidate-18-700m2-de-engage-entrepo-flammes-incendie-laboratoire-lerie-les-pannea": "fr-saint-marcel-ardeche-warehouse-2026",
+    "candidate-boldone-coinvolti-fotovoltaici-incendio-pannelli-sul-tetto-torre": "it-torre-boldone-locatelli-2026"
   },
   "excludedRecords": {
     "index-2025-11-uk-fire-service-tackles-solar-fire-every-two-days": "Aggregate statistics article, not an incident",
@@ -441,6 +445,19 @@
     "candidate-at-been-business-could-fire-have-horrendous-owner-panel-says-solar": "excluded: business-premises fire with no installed PV component reported burning",
     "candidate-actualiza-contra-de-de-energi-incendios-normas-para-paulo-plantas-sa-seg": "context only: updated solar-plant fire-safety rules, not an incident",
     "candidate-10-after-at-brc-breaks-catche-company-destroyed-fire-generator-in-out-pa": "promoted to in-surat-udhna-brc-2026; generator fire burned eight to ten installed rooftop PV modules",
-    "candidate-at-burnt-coffee-did-false-get-hydro-mount-not-plant-power-solar": "excluded: fact check established that the reported solar-plant fire did not occur"
+    "candidate-at-burnt-coffee-did-false-get-hydro-mount-not-plant-power-solar": "excluded: fact check established that the reported solar-plant fire did not occur",
+    "candidate-aan-brand-door-hamont-huis-in-mogelijk-onbewoonbaar-ontstaan-zonnepanele": "pending: credible headline suggests possible PV origin, but the full article and an official cause statement were unavailable",
+    "candidate-arroio-atinge-balnea-comec-de-do-em-em-energia-fogo-galpa-quadro-rio-sil": "promoted to br-balneario-arroio-do-silva-2026; fire service placed flames in the installed PV circuit-breaker box and wiring",
+    "candidate-bij-de-de-hulp-incidenten-installateur-met-nieuwe-zonnepanelen": "context only: fire-service guidance on de-installation support, not an incident",
+    "candidate-dexter-fire-in-panel-plans-project-solar-station-township": "context only: proposed fire-station solar project, not a fire incident",
+    "candidate-energy-farm-fire-for-in-ok-potentia-row-solar-soltec-subpoenas-wins-with": "context only: litigation follow-up concerning an earlier solar-farm fire, not a distinct new incident",
+    "candidate-news-vidisha-आग-टल-दस-बड-मच-यर-लग-लर-हड": "promoted to in-gulabganj-vidisha-2026 as publicly reported; PV-wiring origin remains an initial single-source finding",
+    "candidate-adakah-bateri-berlaku-dan-di-dipertanggungjawabkan-harus-jika-kebakaran-": "context only: household solar-and-battery fire-risk guidance, not an incident",
+    "candidate-आग-एड-छत-टर-नल-पर-यर-रहत-लग-लग-लर-समय": "duplicate excluded coverage of the Noida rooftop solar-battery-only event",
+    "candidate-20-आग-एड-दमकल-नट-नल-पर-पर-पह-लग-लग-लर": "duplicate excluded coverage of the Noida rooftop solar-battery-only event",
+    "candidate-all-at-been-company-company-confirms-deye-fire-have-hospital-individuals": "excluded: inverter-manufacturing and packaging-factory fire, not an installed PV-system incident",
+    "candidate-al-da-dell-di-edificio-euro-fotovoltaico-impianto-investimento-libera-me": "context only: new PV installation project announcement, not a fire incident",
+    "candidate-boldone-coinvolti-fotovoltaici-incendio-pannelli-sul-tetto-torre": "duplicate coverage mapped to it-torre-boldone-locatelli-2026",
+    "candidate-18-700m2-de-engage-entrepo-flammes-incendie-laboratoire-lerie-les-pannea": "promoted to fr-saint-marcel-ardeche-warehouse-2026; rooftop PV array was burned but ignition source remains unresolved"
   }
 }
